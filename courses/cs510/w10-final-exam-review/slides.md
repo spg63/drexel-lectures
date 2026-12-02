@@ -660,7 +660,7 @@ The autoencoder is forced through a bottleneck, so it has to learn features that
 
 # What to expect
 
-- **Cumulative**, open notes and open book, open for multiple days (like the midterm)
+- **Cumulative**, open notes and open book, open for multiple days (like the midterm). Open from Sunday 12/6, 8am until Wednesday 12/9, 11:59pm. 
 - Short answer:
    - Explain terminology; advantages and problems of different approaches
    - Formulate problems: PEAS, task environments, CSP variables/domains/constraints
@@ -676,6 +676,7 @@ TODO(Sean): confirm the logistics line (dates, window, open-notes policy) matche
 ---
 layout: statement
 kicker: Questions
+hide: true
 ---
 
 # What do you want to go over again?
