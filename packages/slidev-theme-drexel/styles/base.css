@@ -124,6 +124,12 @@
 .slidev-layout strong { font-weight: 700; color: var(--dx-blue); }
 .slidev-layout small { font-size: var(--fs-small); color: var(--muted); }
 .slidev-layout code { font-family: 'JetBrains Mono', monospace; font-size: 0.86em; }
+
+/* tables: blue header rule, hairline rows, room between columns */
+.slidev-layout table { border-collapse: collapse; margin: 0.5rem 0 0.7rem; font-size: 0.92em; }
+.slidev-layout th { text-align: left; font-weight: 650; color: var(--dx-blue); padding: 0.3em 1.4em 0.35em 0; border-bottom: 2px solid var(--dx-gold-deep); }
+.slidev-layout td { padding: 0.28em 1.4em 0.28em 0; border-bottom: 1px solid var(--paper-2); vertical-align: top; }
+.slidev-layout th:last-child, .slidev-layout td:last-child { padding-right: 0; }
 .slidev-layout :not(pre) > code {
   background: var(--paper-2);
   padding: 0.05em 0.3em;

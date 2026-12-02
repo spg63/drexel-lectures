@@ -674,6 +674,44 @@ TODO(Sean): confirm the logistics line (dates, window, open-notes policy) matche
 -->
 
 ---
+
+# In-class exercises: weeks 1–5
+
+| Week | Exercise | Form |
+|---|---|---|
+| 1 | Is AI possible? | [forms.gle/ZHyLqtXXv58z8JBw5](https://forms.gle/ZHyLqtXXv58z8JBw5) |
+| 1 | PEAS: autonomous Mars rover | [forms.gle/1zBXwZBVjvE2b7Pp6](https://forms.gle/1zBXwZBVjvE2b7Pp6) |
+| 2 | PEAS: autonomous Mars rover | [forms.gle/sxLMvQrpWJt3zdKa6](https://forms.gle/sxLMvQrpWJt3zdKa6) |
+| 3 | Romanian railroad with UCS | [forms.gle/ZPkJHhvHQKgep5AG9](https://forms.gle/ZPkJHhvHQKgep5AG9) |
+| 3 | Romanian railroad with A\* | [forms.gle/ERET4LiZvMrgzh1dA](https://forms.gle/ERET4LiZvMrgzh1dA) |
+| 4 | Minimax on a game tree | [forms.gle/DBjHHUhmD8j5CsCG6](https://forms.gle/DBjHHUhmD8j5CsCG6) |
+| 4 | Same tree, redone with alpha-beta | [forms.gle/UHsNeg9svutqrFqm8](https://forms.gle/UHsNeg9svutqrFqm8) |
+| 5 | Airport placement on the Romania map | [forms.gle/6z3xMpoj35xFJwiBA](https://forms.gle/6z3xMpoj35xFJwiBA) |
+
+<!--
+Google Forms links pulled from the original lecture decks, in lecture order. Redo these as practice; they're the closest thing to exam questions we have.
+-->
+
+---
+
+# In-class exercises: weeks 6–9
+
+| Week | Exercise | Form |
+|---|---|---|
+| 6 | Backtracking search (skipped in class) | [forms.gle/7V7ConVNUrN1N5ze7](https://forms.gle/7V7ConVNUrN1N5ze7) |
+| 6 | CSP review | [forms.gle/rrFUvf9oQH7bCDjc8](https://forms.gle/rrFUvf9oQH7bCDjc8) |
+| 7 | Optimal values on a 2×2 grid | [forms.gle/4B1ghjAn8ZVRg7Ey5](https://forms.gle/4B1ghjAn8ZVRg7Ey5) |
+| 7 | MDP take-home (watch the wording) | [forms.gle/EMo6hgzHSZfDKdqCA](https://forms.gle/EMo6hgzHSZfDKdqCA) |
+| 8 | TD learning updates | [forms.gle/hXYMqHjGvHJsr5gL6](https://forms.gle/hXYMqHjGvHJsr5gL6) |
+| 9 | Neural unit outputs | [forms.gle/d4FMWy4b2XUkPriY6](https://forms.gle/d4FMWy4b2XUkPriY6) |
+
+<Aside label="Study tip">Redo the exercises before you look at your old answers. The trace-style ones are the closest thing to exam questions.</Aside>
+
+<!--
+Week 6's first exercise was skipped in class but the form still works. Week 7's second one was the take-home.
+-->
+
+---
 layout: statement
 kicker: Questions
 hide: true

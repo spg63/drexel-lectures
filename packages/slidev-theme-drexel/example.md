@@ -168,6 +168,22 @@ $$
 
 ---
 
+# Tables
+
+| Algorithm | Open list order | Complete | Optimal |
+|---|---|---|---|
+| BFS | shallowest first | yes | unit costs |
+| DFS | deepest first | no | no |
+| UCS | cheapest $g(n)$ first | yes | yes |
+| A\* | lowest $g(n) + h(n)$ first | yes | admissible $h$ |
+
+Plain markdown tables. Keep them to about eight rows; past that, split the slide.
+
+<!--
+Tables come from the theme: gold rule under the header, hairline rows, padding between columns.
+-->
+---
+
 # Builds: reveal on click
 
 The BFS fringe, one expansion per click:

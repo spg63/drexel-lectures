@@ -50,6 +50,7 @@ Slide numbers appear bottom right on default, split and figure slides, so studen
   - Never `c-*` or `text-*` classes. UnoCSS owns those prefixes and silently overrides them.
   - Purple is legacy; avoid it in new material.
 - **Asides:** `<Aside>…</Aside>` or `<Aside label="Exam tip">…</Aside>` for instructor notes the students should also see. One per slide.
+- **Tables:** plain markdown tables; the theme styles them. About eight rows at most, then split the slide.
 - **Speaker notes:** every content slide ends with an HTML comment `<!-- … -->` holding what you'll say.
 
 ## Figures
@@ -58,6 +59,7 @@ Slide numbers appear bottom right on default, split and figure slides, so studen
 - `.fig` uses `mix-blend-mode: multiply`, so white image backgrounds disappear into the paper. Transparent PNG or SVG is still better.
 - Put images in the deck's `public/img/` and reference them as `/img/...`.
 - Prefer a real diagram (Mermaid, SVG, a clean PNG) over a screenshot of someone else's slide.
+- SVG text drawn into an `<img>` can't use the theme's web fonts and falls back to a wider system font. Leave about 30% slack on every label and keep labels off the viewBox edge.
 
 ## Math and code
 
